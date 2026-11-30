@@ -1,6 +1,10 @@
 # Default owners for the entire repository.
 * @bbutler-databank @smclean-databank
-
 # CI/CD and repository automation.
 .github/ @bbutler-databank
 .github/workflows/ @bbutler-databank
+# Shared setup scripts and tutorial configuration copied into every training repository.
+setup.ps1 @bbutler-databank
+setup.json @bbutler-databank
+load-tutorial.ps1 @bbutler-databank
+workflows/ @bbutler-databank
